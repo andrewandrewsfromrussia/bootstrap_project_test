@@ -1,0 +1,1 @@
+Положите сюда logo.png и avatar.png
